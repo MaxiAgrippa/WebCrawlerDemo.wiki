@@ -1,0 +1,10 @@
+[https://jsoup.org/apidocs/org/jsoup/nodes/Element.html#select(java.lang.String)](https://jsoup.org/apidocs/org/jsoup/nodes/Element.html#select(java.lang.String))
+
+[https://jsoup.org/cookbook/extracting-data/dom-navigation](https://jsoup.org/cookbook/extracting-data/dom-navigation)
+
+[https://jsoup.org](https://jsoup.org)
+
+[https://jsoup.org/apidocs/org/jsoup/select/Selector.html](https://jsoup.org/apidocs/org/jsoup/select/Selector.html)
+
+[https://jsoup.org/cookbook/extracting-data/dom-navigation](https://jsoup.org/cookbook/extracting-data/dom-navigation)
+
