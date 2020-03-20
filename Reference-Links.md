@@ -9,3 +9,5 @@
 [https://jsoup.org/cookbook/extracting-data/dom-navigation](https://jsoup.org/cookbook/extracting-data/dom-navigation)
 
 [https://www.javamex.com/tutorials/exceptions/exceptions_throwing.shtml](https://www.javamex.com/tutorials/exceptions/exceptions_throwing.shtml)
+
+[https://mkyong.com/java/jsoup-basic-web-crawler-example/](https://mkyong.com/java/jsoup-basic-web-crawler-example/)
