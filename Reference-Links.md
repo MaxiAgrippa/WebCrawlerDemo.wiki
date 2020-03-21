@@ -11,3 +11,5 @@
 [https://www.javamex.com/tutorials/exceptions/exceptions_throwing.shtml](https://www.javamex.com/tutorials/exceptions/exceptions_throwing.shtml)
 
 [https://mkyong.com/java/jsoup-basic-web-crawler-example/](https://mkyong.com/java/jsoup-basic-web-crawler-example/)
+
+[https://jsoup.org/apidocs/org/jsoup/nodes/Element.html](https://jsoup.org/apidocs/org/jsoup/nodes/Element.html)
